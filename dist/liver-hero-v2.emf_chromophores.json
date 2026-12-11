@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "liver_gallbladder",
+  "tissue_profile": "hepatic_cytochrome_bilirubin_biliverdin",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.4662,
+      0.2712,
+      0.2505
+    ],
+    "p10_srgb": [
+      0.2745,
+      0.1294,
+      0.1176
+    ],
+    "p90_srgb": [
+      0.6667,
+      0.498,
+      0.4824
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.3388,
+    "deoxyhemoglobin_fraction": 0.0987,
+    "bilirubin_biliverdin_fraction": 0.08,
+    "hydroxyapatite_mineral_fraction": 0.0295,
+    "melanin_lipofuscin_fraction": 0.1868,
+    "water_collagen_scattering_fraction": 0.4812
+  },
+  "optical_ior": 1.385,
+  "subsurface_mean_free_path_mm": 2.4
+}
