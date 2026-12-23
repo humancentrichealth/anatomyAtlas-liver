@@ -79,3 +79,13 @@ hero_3d_v2_upgrade:
   chromophore_sidecar: "dist/liver-hero-v2.emf_chromophores.json"
   unified_hmc_v2: "dist/liver-hero-v2.hmc"
   surface_rgba_sections: 0
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:9b226197bee1f5a3b72664d663ef2d0c21c2dd1e3e2536bb207c7e7dcc3aa8ff"
+  pre_upgrade_sha256: "9b226197bee1f5a3b72664d663ef2d0c21c2dd1e3e2536bb207c7e7dcc3aa8ff"
